@@ -69,6 +69,6 @@ print("Location:", g.getLocation())
 
 
 
-##Result:
+## Result:
 Thus, the Python program demonstrating multilevel inheritance across Parent, Child, and Grandchild classes to collect and display a person's name, age, and location has been executed successfully.
 
